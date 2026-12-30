@@ -1,0 +1,1 @@
+# furious-yomi-skins-manager
