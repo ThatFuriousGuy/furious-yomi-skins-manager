@@ -87,6 +87,7 @@
     "nok": {"extra_data":[]},
     "Cherry": {"extra_data":[]},
     "Mana": {"extra_data":[]},
-    "HitsuuDesu": {"extra_data":[]}
+    "HitsuuDesu": {"extra_data":[]},
+    "steph": {"extra_data":["Developer"]}
   }
 }
