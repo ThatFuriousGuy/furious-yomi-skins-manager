@@ -118,6 +118,7 @@
   },
   "Ascender": {
     "steph": {"extra_data":["Developer"]},
-    "nok": {"extra_data":[]}
+    "nok": {"extra_data":[]},
+    "Cherry": {"extra_data":[]}
   }
 }
