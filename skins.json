@@ -108,6 +108,7 @@
     "samuraiarceus": {"extra_data":[]},
     "Furious": {"extra_data":[]},
     "Shaygar": {"extra_data":[]},
-    "FlamingFuze": {"extra_data":[]}
+    "FlamingFuze": {"extra_data":[]},
+    "system__shutdown": {"extra_data":[]}
   }
 }
