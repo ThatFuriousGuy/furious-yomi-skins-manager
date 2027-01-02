@@ -117,6 +117,7 @@
     "Chicken": {"extra_data":[]}
   },
   "Ascender": {
-    "steph": {"extra_data":["Developer"]}
+    "steph": {"extra_data":["Developer"]},
+    "nok": {"extra_data":[]}
   }
 }
