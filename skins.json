@@ -109,6 +109,7 @@
     "Furious": {"extra_data":[]},
     "Shaygar": {"extra_data":[]},
     "FlamingFuze": {"extra_data":[]},
-    "system__shutdown": {"extra_data":[]}
+    "system__shutdown": {"extra_data":[]},
+    "switchsurf": {"extra_data":[]}
   }
 }
